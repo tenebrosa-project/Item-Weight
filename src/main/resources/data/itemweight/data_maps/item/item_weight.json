@@ -1,0 +1,9 @@
+{
+  "values": {
+    "minecraft:apple": 0.2,
+    "minecraft:iron_ingot": 0.5,
+    "minecraft:diamond": 0.3,
+    "minecraft:cobblestone": 1.0,
+    "#minecraft:logs": { "weight": 4.0 }
+  }
+}

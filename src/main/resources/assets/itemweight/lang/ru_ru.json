@@ -1,0 +1,7 @@
+{
+  "attribute.name.itemweight.max_carry_weight": "Грузоподъёмность",
+  "tooltip.itemweight.weight": "Вес: %s",
+  "tooltip.itemweight.weight_stack": "Вес: %s (стак: %s)",
+  "commands.itemweight.load": "Вы несёте %s / %s",
+  "commands.itemweight.load.overloaded": "Перегруз! Вы несёте %s / %s"
+}

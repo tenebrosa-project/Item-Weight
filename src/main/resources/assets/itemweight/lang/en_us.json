@@ -1,0 +1,7 @@
+{
+  "attribute.name.itemweight.max_carry_weight": "Max Carry Weight",
+  "tooltip.itemweight.weight": "Weight: %s",
+  "tooltip.itemweight.weight_stack": "Weight: %s (stack: %s)",
+  "commands.itemweight.load": "Carrying %s / %s",
+  "commands.itemweight.load.overloaded": "Overloaded! Carrying %s / %s"
+}
